@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>✦ Cuando La Noche Le Pidió Al Destino Que Me Dejara Vivir En El Latido De Tu Alma ✦</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:
+radial-gradient(circle at top,#221142 0%,#130a2a 28%,#090512 55%,#040308 100%);
+overflow-x:hidden;
+font-family:'Cormorant Garamond',serif;
+color:#fff;
+
+}
+
+/*------------------- Fondo --------------------*/
+
+body::before{
+
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+opacity:.45;
+
+background-image:
+
+radial-gradient(circle,#ffffff 1.3px,transparent 1.4px),
+radial-gradient(circle,#dcbcff .8px,transparent 1px),
+radial-gradient(circle,#ffe7c8 .9px,transparent 1.2px);
+
+background-size:
+180px 180px,
+240px 240px,
+320px 320px;
+
+animation:
+skyMove 130s linear infinite;
+
+}
+
+@keyframes skyMove{
+
+from{
+transform:translateY(0px);
+}
+
+to{
+transform:translateY(-260px);
+}
+
+}
+
+/*---------------- Halo central ----------------*/
+
+.heartGlow{
+
+position:fixed;
+left:50%;
+top:50%;
+
+width:900px;
+height:900px;
+
+transform:translate(-50%,-50%);
+
+border-radius:50%;
+
+background:
+
+radial-gradient(circle,
+rgba(255,175,235,.16),
+transparent 68%);
+
+filter:blur(35px);
+
+animation:
+pulseHeart 7s ease-in-out infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes pulseHeart{
+
+0%,100%{
+
+transform:translate(-50%,-50%) scale(.95);
+
+opacity:.45;
+
+}
+
+50%{
+
+transform:translate(-50%,-50%) scale(1.08);
+
+opacity:.9;
+
+}
+
+}
+
+/*---------------- Partículas ----------------*/
+
+.spark{
+
+position:fixed;
+
+width:4px;
+height:4px;
+
+border-radius:50%;
+
+background:white;
+
+box-shadow:
+
+0 0 12px white,
+0 0 20px #ffd9ff;
+
+animation:
+floatSpark linear infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes floatSpark{
+
+from{
+
+transform:translateY(110vh);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+85%{
+
+opacity:1;
+
+}
+
+to{
+
+transform:translateY(-20vh);
+
+opacity:0;
+
+}
+
+}
+
+/*--------------- Contenedor ----------------*/
+
+.wrapper{
+
+width:min(900px,92%);
+
+margin:auto;
+
+padding-top:120px;
+padding-bottom:140px;
+
+position:relative;
+z-index:2;
+
+}
+
+/*------------- Título flotante --------------*/
+
+.title{
+
+text-align:center;
+
+font-family:'Cinzel',serif;
+
+font-size:clamp(1.9rem,5vw,3.3rem);
+
+line-height:1.45;
+
+letter-spacing:2px;
+
+color:#fff8fd;
+
+text-shadow:
+
+0 0 12px #ffb7ec,
+0 0 35px rgba(255,175,235,.45);
+
+animation:
+titleFloat 7s ease-in-out infinite;
+
+}
+
+@keyframes titleFloat{
+
+0%,100%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+}
+
+.date{
+
+margin-top:25px;
+
+text-align:center;
+
+font-size:1.15rem;
+
+letter-spacing:3px;
+
+color:#efdfff;
+
+opacity:.9;
+
+}
+
+/*------------ Línea del destino ------------*/
+
+.destiny{
+
+margin:90px auto;
+
+width:2px;
+
+height:180px;
+
+position:relative;
+
+background:
+
+linear-gradient(
+
+to bottom,
+
+transparent,
+
+#ffe9fa,
+
+#ffd1ef,
+
+transparent);
+
+overflow:hidden;
+
+}
+
+.destiny::after{
+
+content:"";
+
+position:absolute;
+
+left:-6px;
+
+top:-25px;
+
+width:14px;
+height:14px;
+
+border-radius:50%;
+
+background:white;
+
+box-shadow:
+
+0 0 18px white,
+0 0 35px #ffd8f5,
+0 0 60px #ffb5e8;
+
+animation:
+lightTravel 5s linear infinite;
+
+}
+
+@keyframes lightTravel{
+
+0%{
+
+top:-18px;
+
+}
+
+100%{
+
+top:180px;
+
+}
+
+}
+
+/*--------------- Cristales ----------------*/
+
+.verse{
+
+position:relative;
+
+margin:60px 0;
+
+padding:50px;
+
+background:
+
+linear-gradient(
+145deg,
+rgba(255,255,255,.08),
+rgba(255,255,255,.03));
+
+border:
+
+1px solid rgba(255,255,255,.12);
+
+backdrop-filter:blur(18px);
+
+border-radius:34px;
+
+overflow:hidden;
+
+transition:.6s;
+
+}
+
+.verse:hover{
+
+transform:
+
+translateY(-10px)
+scale(1.01);
+
+box-shadow:
+
+0 25px 80px rgba(255,182,231,.22);
+
+}
+
+.verse::before{
+
+content:"";
+
+position:absolute;
+
+left:-40%;
+top:-120%;
+
+width:80%;
+height:320%;
+
+background:
+
+linear-gradient(
+transparent,
+rgba(255,255,255,.16),
+transparent);
+
+transform:rotate(18deg);
+
+animation:
+glass 9s linear infinite;
+
+}
+
+@keyframes glass{
+
+100%{
+
+left:160%;
+
+}
+
+}
+
+.stanza{
+
+font-size:2rem;
+
+line-height:2.2;
+
+text-align:center;
+
+color:#fffdfd;
+
+text-shadow:
+
+0 0 10px rgba(255,255,255,.08);
+
+}
+
+.apodo{
+
+display:block;
+
+margin-bottom:35px;
+
+font-size:2.6rem;
+
+font-family:'Cinzel',serif;
+
+color:#ffe8f8;
+
+text-shadow:
+
+0 0 18px #ffc6ee;
+
+}
+
+/* Continúa en la Parte 2 */
+</style>
+
+</head>
+
+<body>
+
+<div class="heartGlow"></div>
+
+<script>
+
+for(let i=0;i<90;i++){
+
+const s=document.createElement("span");
+
+s.className="spark";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.animationDuration=(10+Math.random()*20)+"s";
+
+s.style.animationDelay=(Math.random()*20)+"s";
+
+document.body.appendChild(s);
+
+}
+
+</script>
+
+<div class="wrapper">
+
+<div class="title">
+
+✦<br>
+
+CUANDO LA NOCHE LE PIDIÓ AL DESTINO<br>
+
+QUE ME DEJARA VIVIR<br>
+
+EN EL LATIDO DE TU ALMA
+
+<br>✦
+
+</div>
+
+<div class="date">
+
+Martes, 4 de agosto de 2026
+
+</div>
+
+<div class="destiny"></div>
+
+<div class="verse">
+
+<div class="stanza">
+
+<span class="apodo">
+
+Mi Aurora del Silencio Eterno...
+
+</span>
+
+Hay noches que nacen para ser olvidadas.
+
+<br><br>
+
+Pero esta...
+
+<br><br>
+
+esta fue creada únicamente para pronunciar tu nombre.
+
+<br><br>
+
+Porque mientras el mundo cierra sus ventanas,
+
+el universo abre las suyas solamente para contemplar la manera en que mi corazón pronuncia cada una de las letras que forman tu existencia.
+
+<br><br>
+
+Y esta noche...
+
+<br><br>
+
+quiero amarte con palabras que jamás hayan sido escritas.
+
+<br><br>
+
+Quiero abrazarte con versos que todavía no existen.
+
+<br><br>
+
+Quiero construir un rincón donde solamente tú y yo podamos respirar el mismo infinito.
+
+</div>
+
+  </div>
+
+<!-- ========================= -->
+<!--      PARTE 2              -->
+<!-- Pegar justo después del   -->
+<!-- último </div> de la Parte 1 -->
+<!-- ========================= -->
+
+<div class="destiny"></div>
+
+<div class="verse">
+
+<div class="stanza">
+
+Porque descubrí que desde que llegaste,
+
+<br><br>
+
+mi vida dejó de medirse por días.
+
+<br><br>
+
+Ahora se mide por la cantidad de veces que sonrío cuando apareces.
+
+<br><br>
+
+Por la cantidad de veces que cierro los ojos imaginando tu voz.
+
+<br><br>
+
+Por la cantidad de veces que mi corazón insiste en decirme que nací únicamente para encontrarte.
+
+<br><br><br>
+
+<span class="apodo">
+
+Mi Aurora del Silencio Eterno...
+
+</span>
+
+No existe rincón del universo donde no quisiera llevarte tomada de la mano.
+
+<br><br>
+
+Si pudiera...
+
+<br>
+
+escribiría tu nombre sobre cada estrella.
+
+<br><br>
+
+Si pudiera...
+
+<br>
+
+le pediría al viento que aprendiera tu perfume.
+
+<br><br>
+
+Si pudiera...
+
+<br>
+
+convencería a la luna de quedarse despierta únicamente para iluminar tu sonrisa.
+
+<br><br>
+
+Porque todo parece pequeño cuando intento compararlo contigo.
+
+<br><br>
+
+Tú eres esa casualidad imposible que terminó convirtiéndose en el hogar donde descansa mi alma.
+
+</div>
+
+</div>
+
+<div class="destiny"></div>
+
+<div class="verse">
+
+<div class="stanza">
+
+Y no sabes cuánto deseo poder acercarme a ti...
+
+<br><br>
+
+Mirarte sin decir una sola palabra.
+
+<br><br>
+
+Acariciar lentamente tu cabello.
+
+<br><br>
+
+Perderme en tus ojos como si fueran el único lugar donde el tiempo decide detenerse.
+
+<br><br>
+
+Tomar tus manos entre las mías...
+
+<br><br>
+
+Y sentir que el universo entero cabe exactamente en ese pequeño espacio donde nuestros dedos deciden encontrarse.
+
+<br><br><br>
+
+Hay personas que hablan del destino.
+
+<br><br>
+
+Yo prefiero hablar de ti.
+
+<br><br>
+
+Porque el destino solamente une caminos.
+
+<br><br>
+
+Tú cambiaste completamente el mío.
+
+<br><br>
+
+Llegaste sin hacer ruido.
+
+<br><br>
+
+Y ahora eres el sonido más hermoso que existe dentro de mi corazón.
+
+</div>
+
+</div>
+
+<div class="destiny"></div>
+
+<div class="verse">
+
+<div class="stanza">
+
+Cada recuerdo contigo se convierte en una constelación.
+
+<br><br>
+
+Cada sonrisa tuya ilumina una parte de mí que antes permanecía dormida.
+
+<br><br>
+
+Cada abrazo imaginado consigue hacer que la distancia parezca mucho más pequeña.
+
+<br><br>
+
+Y cada "te amo" que nace dentro de mí...
+
+<br><br>
+
+parece más inmenso que el anterior.
+
+<br><br><br>
+
+<span class="apodo">
+
+Mi hermosa Aurora del Silencio Eterno...
+
+</span>
+
+Si alguna vez la eternidad preguntara cuál fue la obra más perfecta que contempló el universo...
+
+<br><br>
+
+No señalaría una galaxia.
+
+<br><br>
+
+No señalaría un amanecer.
+
+<br><br>
+
+No señalaría un océano.
+
+<br><br>
+
+Te señalaría a ti.
+
+</div>
+
+</div>
+
+<div class="destiny"></div>
+
+  <div class="verse">
+
+<div class="stanza">
+
+Porque nunca he conocido algo tan delicadamente hermoso.
+
+<br><br>
+
+Tan intensamente maravilloso.
+
+<br><br>
+
+Tan profundamente capaz de cambiar la vida de alguien con una simple sonrisa.
+
+<br><br>
+
+Quisiera aprender de memoria cada pequeño detalle tuyo.
+
+<br><br>
+
+La manera en que ríes.
+
+<br><br>
+
+La forma en que tus ojos brillan.
+
+<br><br>
+
+La ternura escondida en tu voz.
+
+<br><br>
+
+La dulzura con la que haces que incluso mis días más difíciles encuentren una razón para seguir adelante.
+
+<br><br><br>
+
+No quiero ser solamente alguien que pasa por tu vida.
+
+<br><br>
+
+Quiero convertirme en ese lugar donde siempre puedas descansar.
+
+<br><br>
+
+En la calma después de cada tormenta.
+
+<br><br>
+
+En el abrazo donde desaparezcan todos tus miedos.
+
+<br><br>
+
+En el corazón que jamás deje de elegirte.
+
+</div>
+
+</div>
+
+<div class="destiny"></div>
+
+<div class="verse">
+
+<div class="stanza">
+
+Porque elegirte una vez sería demasiado poco.
+
+<br><br>
+
+Yo quiero elegirte cada amanecer.
+
+<br><br>
+
+Cada tarde.
+
+<br><br>
+
+Cada noche.
+
+<br><br>
+
+Cada vida que pudiera existir después de esta.
+
+<br><br><br>
+
+Si el tiempo quisiera llevarse mis recuerdos...
+
+<br><br>
+
+Lucharía únicamente por conservar uno.
+
+<br><br>
+
+El recuerdo de haberte amado.
+
+<br><br>
+
+Porque incluso si el universo desapareciera...
+
+<br><br>
+
+Estoy seguro de que mi amor seguiría buscándote entre las cenizas de las estrellas.
+
+<br><br><br>
+
+Y si algún día mis palabras dejaran de existir...
+
+<br><br>
+
+Espero que mis ojos todavía sepan decirte todo lo que siento.
+
+<br><br>
+
+Porque hay amores que pueden explicarse.
+
+<br><br>
+
+El mío no.
+
+<br><br>
+
+El mío solamente puede sentirse.
+
+</div>
+
+</div>
+
+<div class="destiny"></div>
+
+<div class="verse">
+
+<div class="stanza">
+
+Esta noche, mientras el cielo guarda silencio, vuelvo a hacerle una promesa al universo.
+
+<br><br>
+
+Prometo seguir enamorándome de ti incluso cuando crea que ya no es posible hacerlo más.
+
+<br><br>
+
+Prometo descubrir nuevas maneras de demostrarte cuánto significas para mí.
+
+<br><br>
+
+Prometo cuidar cada parte de tu corazón con la misma delicadeza con la que se sostiene un sueño que jamás quiere romperse.
+
+<br><br>
+
+Y prometo que, mientras mi pecho siga regalándome un solo latido más...
+
+<br><br>
+
+Ese latido seguirá pronunciando tu nombre.
+
+</div>
+
+</div>
+
+<div class="destiny"></div>
+
+  <div class="verse">
+
+<div class="stanza">
+
+Porque tú no eres solamente el amor de mi vida.
+
+<br><br>
+
+Eres la razón por la que mi vida aprendió el verdadero significado del amor.
+
+<br><br><br>
+
+Y si esta noche pudiera pedir un único deseo...
+
+<br><br>
+
+No pediría riquezas.
+
+<br><br>
+
+No pediría tiempo.
+
+<br><br>
+
+No pediría estrellas.
+
+<br><br>
+
+Pediría solamente una cosa...
+
+<br><br>
+
+Que cuando el universo vuelva a escribir nuestra historia mañana,
+
+descubra que todavía existe una forma completamente nueva de hacerte sentir cuánto te amo.
+
+<br><br><br>
+
+Porque contigo...
+
+<br><br>
+
+cada noche deja de ser simplemente una noche.
+
+<br><br>
+
+Se convierte en el lugar donde mi corazón vuelve a enamorarse de la misma mujer...
+
+<br><br>
+
+como si fuera la primera vez,
+
+<br><br>
+
+pero con un amor infinitamente más profundo que ayer.
+
+<br><br><br>
+
+❤️
+
+</div>
+
+</div>
+
+<div style="
+margin:120px auto 70px;
+width:170px;
+height:170px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:4rem;
+background:radial-gradient(circle,
+rgba(255,255,255,.16),
+rgba(255,182,230,.08),
+transparent 75%);
+border:1px solid rgba(255,255,255,.15);
+box-shadow:
+0 0 35px rgba(255,182,230,.35),
+0 0 90px rgba(255,182,230,.18);
+animation:sealPulse 5s ease-in-out infinite;
+">
+
+✦
+
+</div>
+
+<div style="
+text-align:center;
+font-family:'Cinzel',serif;
+letter-spacing:4px;
+font-size:1rem;
+color:#f7dff4;
+opacity:.9;
+padding-bottom:80px;
+">
+
+El universo seguirá escribiendo nuestro amor
+<br><br>
+∞
+
+</div>
+
+<style>
+
+@keyframes sealPulse{
+
+0%,100%{
+
+transform:scale(1);
+filter:brightness(1);
+
+}
+
+50%{
+
+transform:scale(1.08);
+filter:brightness(1.25);
+
+}
+
+}
+
+.visible{
+
+opacity:1 !important;
+transform:translateY(0) scale(1) !important;
+
+}
+
+.verse{
+
+opacity:0;
+transform:translateY(70px) scale(.96);
+
+}
+
+</style>
+
+<script>
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add("visible");
+
+}
+
+});
+
+},{threshold:.18});
+
+document.querySelectorAll(".verse").forEach(v=>observer.observe(v));
+
+document.addEventListener("pointermove",e=>{
+
+for(let i=0;i<2;i++){
+
+const star=document.createElement("span");
+
+star.style.position="fixed";
+star.style.left=e.clientX+(Math.random()*24-12)+"px";
+star.style.top=e.clientY+(Math.random()*24-12)+"px";
+star.style.width="3px";
+star.style.height="3px";
+star.style.borderRadius="50%";
+star.style.background="white";
+star.style.pointerEvents="none";
+star.style.boxShadow="0 0 12px #fff,0 0 20px #ffd5f4";
+star.style.transition="1.3s";
+star.style.zIndex="9999";
+
+document.body.appendChild(star);
+
+requestAnimationFrame(()=>{
+
+star.style.opacity="0";
+star.style.transform="translateY(-35px) scale(0)";
+
+});
+
+setTimeout(()=>star.remove(),1300);
+
+}
+
+});
+
+</script>
+
+</div>
+
+</body>
+</html>
